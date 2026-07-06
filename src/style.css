@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container {
+    display: flex;
+}
+
+header{
+    background: pink;
+    padding: 20px;
+    text-align: center;
+}
+
+.side{
+    width: 250px;
+    background: #bfffe8;
+    min-height: 20px;
+    padding: 20px;
+}
+
+main{
+    background-color: bisque;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px;
+}
+
+table{
+    background-color: bisque;
+}
+
+
+td,th{
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+.button-area{
+    text-align: right;
+    margin-top: 20px;
+}
+
+.footer{
+    display: flex;
+    background: #8a8181;
+    padding: 20px;
+}
