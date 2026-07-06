@@ -43,7 +43,7 @@ $result = mail(
         echo "送信に失敗しました。";
     }
 ?>
-    <p><a href="contact.php">お問い合わせファームに戻る</a></p><br>
+    <p><a href="contact.php">お問い合わせフォームに戻る</a></p><br>
 
 </body>
 </html>
