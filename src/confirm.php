@@ -12,19 +12,19 @@ $message = $_POST["message"];
 
 $errors = [];
 if (empty($_POST["name"])){
-    $errors["name"] = "エラー";
+    $errors["name"] = "エラー：名前の項目が空欄です。入力してください。";
 }
 if (empty($_POST["companyName"])){
-    $errors["companyName"] = "エラー";
+    $errors["companyName"] = "エラー：会社名の項目が空欄です。入力してください。";
 }
 if (empty($_POST["email"])){
-    $errors["email"] = "エラー";
+    $errors["email"] = "エラー：メールアドレスの項目が空欄です。入力してください。";
 }
 if (empty($_POST["age"])){
-    $errors["age"] = "エラー";
+    $errors["age"] = "エラー：年齢の項目が空欄です。入力してください。";
 }
 if (empty($_POST["message"])){
-    $errors["message"] = "エラー";
+    $errors["message"] = "エラー：お問い合わせ内容の項目が空欄です。入力してください。";
 }
 
 
