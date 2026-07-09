@@ -59,9 +59,21 @@ if (empty($_POST["message"])){
 
 
     <main>
-    <form action="send.php" method="post">
 
-        <table border="3px">
+    <?php
+    if (!empty($errors)){
+        foreach ($errors as $error) {
+            echo "<p>$error</p>";
+        }
+
+        echo '<button type="button" onclick="history.back()">戻る</button>';
+
+        exit;
+    }
+    ?>
+
+    <form action="send.php" method="post">
+        <table border="3">
             <tr>
                 <th>お名前</th>
                 <td>
@@ -95,8 +107,7 @@ if (empty($_POST["message"])){
         </table>
 
         <div class="button-area">
-
-            <button type="submit">送信</button>
+            <input type="submit" value="送信">
             <button type="button" onclick="history.back()">戻る</button>
 
         </div>
@@ -114,7 +125,6 @@ if (empty($_POST["message"])){
     <footer class="footer">
     </footer>
 
-<script src="style.js"></script>
 
 </body>
 </html>

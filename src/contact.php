@@ -27,7 +27,7 @@
     <main>
     <form action="confirm.php" method="post" onsubmit="return checkForm()">
 
-        <table border="3px">
+        <table border="3">
             <tr>
                 <th>お名前</th>
                 <td>
